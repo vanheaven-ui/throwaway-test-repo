@@ -1,0 +1,1 @@
+create table public."MyTable" (id uuid primary key);
